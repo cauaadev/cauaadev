@@ -2,37 +2,36 @@
 
 <img src="https://avatars.githubusercontent.com/cauaadev" width="100"/>
 
-<h1>Cauã Souza</h1>
+<h1>Cauã Diniz</h1>
 
-<code>Back-End Developer · Data Analysis in progress</code>
+<code>Estagiário de TI · Desenvolvedor Back-end Java</code>
 
 <br/>
 
-**Java & Spring Boot · Understanding the theory behind the code**
+**Java & Spring Boot · Entendendo a teoria por trás do código**
 
 </div>
 
 ---
 
-### 👤 About me
+### 👤 Sobre mim
 
-My name is Cauã. I study Computer Science at IBMR and Systems Analysis and Development at Estácio simultaneously. I'm a back-end developer focused on Java and the Spring Boot ecosystem, building RESTful APIs and microservices backed by relational databases (MySQL, PostgreSQL).
+Sou o Cauã. Estudo Ciência da Computação no IBMR e Análise e Desenvolvimento de Sistemas na Estácio ao mesmo tempo. Sou desenvolvedor back-end com foco em Java e no ecossistema Spring Boot, construindo APIs REST com bancos relacionais (MySQL e SQL Server).
 
-At Hori Consultoria, I develop and maintain back-end services and APIs, and I also take care of the infrastructure behind them: AWS (EC2, RDS, VPC, EBS), Docker containers, Linux servers, network and security rules, and SSL/TLS certificates. Before that, at Nexus Profissional, I worked on REST API features and wrote automated unit and integration tests with JUnit and Mockito.
+Na Hori Consultoria, desenvolvi em Python parte de um SaaS de gestão para clínica médica (back-end, integração e infraestrutura) e dou suporte à infraestrutura na AWS (EC2, RDS, S3 e Route 53). Antes, na Nexus Profissional, trabalhei em funcionalidades de API REST e escrevi testes automatizados unitários e de integração.
 
-Outside work, I built and run Nahora, a production SaaS scheduling platform for barbershops, salons and clinics. It uses Java, Spring Boot, Spring Security, MySQL and React, is hosted on AWS with Docker, and has JWT authentication with 2FA and recurring billing.
+Fora do trabalho, criei e mantenho o naHora, um SaaS de agendamento para barbearias, salões e clínicas, com Java, Spring Boot, Spring Security, MySQL e React, hospedado na AWS, com autenticação JWT, 2FA e cobrança recorrente.
 
-I like understanding the theory behind what I'm doing. I'm not satisfied just applying a tool — I want to know how it works under the hood and why it was built that way. That's why I care about SOLID, Clean Code and layered architecture.
+Gosto de entender a teoria por trás do que faço: não me basta aplicar uma ferramenta, quero saber como ela funciona por dentro e por que foi criada assim. Por isso me importo com SOLID, Clean Code e arquitetura em camadas.
 
-💼 Back-End Developer Intern at Hori Consultoria
+💼 Estagiário de TI na Hori Consultoria
 
-📍 Rio de Janeiro, BR
-
+📍 Rio de Janeiro, RJ
 
 ---
 
-                                              ### 🛠️ Languages and Technologies
----
+### 🛠️ Linguagens e tecnologias
+
 <div align="center">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" title="Java"/>
@@ -47,22 +46,31 @@ I like understanding the theory behind what I'm doing. I'm not satisfied just ap
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" title="NumPy"/>
 &nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="40" title="Scikit-learn"/>
-&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" title="MySQL"/>
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" title="PostgreSQL"/>
 &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" title="Docker"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" title="AWS"/>
+&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" title="Linux"/>
 &nbsp;
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" height="40" title="Postman"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" title="Git"/>
 
 </div>
+
+---
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cauadiniz/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cauasouzadev@gmail.com)
----
+
 </div>
-The person you'll be tomorrow is forged by the person you are today.
+
+<div align="center">
+
+*Quem você será amanhã é forjado pelo que você faz hoje.*
+
+</div>
