@@ -2,35 +2,23 @@
 
 <img src="https://avatars.githubusercontent.com/cauaadev" width="100"/>
 
-<h1>Cauã Diniz</h1>
-
-<code>Estagiário de TI · Desenvolvedor Back-end Java</code>
-
-<br/>
-
-**Java & Spring Boot · Entendendo a teoria por trás do código**
-
 </div>
 
----
+# Olá, eu sou o Cauã Diniz 👋
 
-### 👤 Sobre mim
+Sou desenvolvedor back-end e estagiário de TI na Hori Consultoria, em Java, Spring Boot e AWS. Não me basta aplicar uma ferramenta: quero entender como ela funciona por dentro e por que foi criada assim. Por isso me importo com SOLID, Clean Code e arquitetura em camadas.
 
-Sou o Cauã. Estudo Ciência da Computação no IBMR e Análise e Desenvolvimento de Sistemas na Estácio ao mesmo tempo. Sou desenvolvedor back-end com foco em Java e no ecossistema Spring Boot, construindo APIs REST com bancos relacionais (MySQL e SQL Server).
+Estudo Ciência da Computação no IBMR e Análise e Desenvolvimento de Sistemas na Estácio, e tenho a certificação Java AP CSA.
 
-Na Hori Consultoria, desenvolvi em Python parte de um SaaS de gestão para clínica médica (back-end, integração e infraestrutura) e dou suporte à infraestrutura na AWS (EC2, RDS, S3 e Route 53). Antes, na Nexus Profissional, trabalhei em funcionalidades de API REST e escrevi testes automatizados unitários e de integração.
+Na Hori, ajudei a construir em Python um SaaS de gestão para clínica médica e dou suporte à infraestrutura na AWS (EC2, RDS, S3 e Route 53). Antes, na Nexus Profissional, trabalhei em uma API REST e escrevi testes automatizados.
 
-Fora do trabalho, criei e mantenho o naHora, um SaaS de agendamento para barbearias, salões e clínicas, com Java, Spring Boot, Spring Security, MySQL e React, hospedado na AWS, com autenticação JWT, 2FA e cobrança recorrente.
-
-Gosto de entender a teoria por trás do que faço: não me basta aplicar uma ferramenta, quero saber como ela funciona por dentro e por que foi criada assim. Por isso me importo com SOLID, Clean Code e arquitetura em camadas.
-
-💼 Estagiário de TI na Hori Consultoria
+Fora do trabalho, criei e mantenho o [naHora](https://nahora.net.br), um SaaS de agendamento para barbearias, salões e clínicas, com Java, Spring Boot, Spring Security, MySQL e React, hospedado na AWS, com JWT, 2FA e cobrança recorrente.
 
 📍 Rio de Janeiro, RJ
 
 ---
 
-### 🛠️ Linguagens e tecnologias
+### 🛠️ Tecnologias
 
 <div align="center">
 
@@ -41,10 +29,6 @@ Gosto de entender a teoria por trás do que faço: não me basta aplicar uma fer
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" title="Python"/>
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" title="JavaScript"/>
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" title="Pandas"/>
-&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" title="NumPy"/>
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" title="MySQL"/>
 &nbsp;
@@ -66,11 +50,5 @@ Gosto de entender a teoria por trás do que faço: não me basta aplicar uma fer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cauadiniz/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cauasouzadev@gmail.com)
-
-</div>
-
-<div align="center">
-
-*Quem você será amanhã é forjado pelo que você faz hoje.*
 
 </div>
